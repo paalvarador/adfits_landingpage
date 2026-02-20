@@ -70,7 +70,9 @@ export default function LandingPage() {
           </p>
 
           <div className="flex flex-col md:flex-row gap-4 justify-center">
-            <button className={`${blackOps.className} bg-[#CCFF00] text-black px-10 py-4 rounded-xl text-lg flex items-center justify-center gap-2 hover:shadow-[0_0_20px_rgba(204,255,0,0.4)] transition uppercase`}>
+            <button
+              className={`${blackOps.className} bg-[#CCFF00] text-black px-10 py-4 rounded-xl text-lg flex items-center justify-center gap-2 hover:shadow-[0_0_20px_rgba(204,255,0,0.4)] transition uppercase`}
+            >
               PROBAR 30 DÍAS GRATIS <ArrowRight size={20} />
             </button>
           </div>
@@ -110,7 +112,9 @@ export default function LandingPage() {
       >
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-20">
-            <h3 className={`${blackOps.className} text-4xl mb-4 uppercase tracking-tighter text-[#CCFF00]`}>
+            <h3
+              className={`${blackOps.className} text-4xl mb-4 uppercase tracking-tighter text-[#CCFF00]`}
+            >
               Lanza tu Box en 3 simples pasos
             </h3>
             <p className="text-gray-400">
@@ -163,7 +167,9 @@ export default function LandingPage() {
 
         <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
           <div className="p-8 rounded-3xl border border-white/5 bg-white/5 hover:border-white/20 transition">
-            <h4 className={`${blackOps.className} text-lg text-gray-400 mb-4 text-center uppercase`}>
+            <h4
+              className={`${blackOps.className} text-lg text-gray-400 mb-4 text-center uppercase`}
+            >
               BASIC
             </h4>
             <p className="text-sm text-gray-500 mb-6 text-center">
@@ -171,22 +177,29 @@ export default function LandingPage() {
             </p>
             <ul className="space-y-4 mb-10 text-sm text-gray-300">
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Hasta 50 Atletas
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Hasta 50
+                Atletas
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Programación de WODs
+                <CheckCircle size={16} className="text-[#CCFF00]" />{" "}
+                Programación de WODs
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Pagos PayPhone / PayPal
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Pagos
+                PayPhone / PayPal
               </li>
             </ul>
           </div>
 
           <div className="p-8 rounded-3xl border-2 border-[#CCFF00] bg-[#CCFF00]/5 relative transform md:scale-110 z-10 shadow-[0_0_40px_rgba(204,255,0,0.1)]">
-            <div className={`${blackOps.className} absolute -top-4 left-1/2 -translate-x-1/2 bg-[#CCFF00] text-black text-[10px] px-4 py-1 rounded-full uppercase tracking-widest`}>
+            <div
+              className={`${blackOps.className} absolute -top-4 left-1/2 -translate-x-1/2 bg-[#CCFF00] text-black text-[10px] px-4 py-1 rounded-full uppercase tracking-widest`}
+            >
               Más Popular
             </div>
-            <h4 className={`${blackOps.className} text-xl text-[#CCFF00] mb-4 text-center uppercase`}>
+            <h4
+              className={`${blackOps.className} text-xl text-[#CCFF00] mb-4 text-center uppercase`}
+            >
               IDEAL
             </h4>
             <p className="text-sm text-white/70 mb-6 text-center">
@@ -194,22 +207,28 @@ export default function LandingPage() {
             </p>
             <ul className="space-y-4 mb-10 text-sm text-white">
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Hasta 150 Atletas
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Hasta 150
+                Atletas
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Estadísticas de Ingresos
+                <CheckCircle size={16} className="text-[#CCFF00]" />{" "}
+                Estadísticas de Ingresos
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Gestión de Múltiples Coaches
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Gestión de
+                Múltiples Coaches
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Banner de Anuncios Pro
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Banner de
+                Anuncios Pro
               </li>
             </ul>
           </div>
 
           <div className="p-8 rounded-3xl border border-white/5 bg-white/5 hover:border-white/20 transition">
-            <h4 className={`${blackOps.className} text-lg text-gray-400 mb-4 text-center uppercase`}>
+            <h4
+              className={`${blackOps.className} text-lg text-gray-400 mb-4 text-center uppercase`}
+            >
               PREMIUM
             </h4>
             <p className="text-sm text-gray-500 mb-6 text-center">
@@ -217,20 +236,25 @@ export default function LandingPage() {
             </p>
             <ul className="space-y-4 mb-10 text-sm text-gray-300">
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Atletas Ilimitados
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Atletas
+                Ilimitados
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Soporte Prioritario 24/7
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Soporte
+                Prioritario 24/7
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Exportación de Datos Contables
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Exportación
+                de Datos Contables
               </li>
             </ul>
           </div>
         </div>
 
         <div className="mt-16 text-center">
-          <button className={`${blackOps.className} bg-[#CCFF00] text-black px-12 py-5 rounded-2xl text-xl hover:shadow-[0_0_30px_rgba(204,255,0,0.5)] transition active:scale-95 uppercase`}>
+          <button
+            className={`${blackOps.className} bg-[#CCFF00] text-black px-12 py-5 rounded-2xl text-xl hover:shadow-[0_0_30px_rgba(204,255,0,0.5)] transition active:scale-95 uppercase`}
+          >
             EMPIEZA TU PRUEBA DE 30 DÍAS GRATIS
           </button>
         </div>
@@ -269,7 +293,30 @@ export default function LandingPage() {
               question="¿Mis atletas tienen que pagar por la App?"
               answer="No, la descarga para atletas es gratuita. El servicio lo cubre el dueño del Box mediante su suscripción mensual."
             />
+            <FaqItem
+              question="¿Cómo puedo eliminar mi cuenta y mis datos personales?"
+              answer="Puedes solicitar la eliminación de tu cuenta directamente desde tu Perfil en la App. Tu cuenta entrará en un periodo de gracia de 30 días donde permanecerá inactiva. Si no inicias sesión en ese tiempo, todos tus datos personales (PRs, asistencias y perfil) serán borrados permanentemente de nuestros servidores por seguridad y privacidad."
+            />
           </div>
+        </div>
+      </section>
+
+      {/* --- SECCIÓN SEGURIDAD DE DATOS (REQUERIDO POR GOOGLE) --- */}
+      <section className="py-12 border-t border-white/5 bg-[#CCFF00]/5">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <div className="flex justify-center mb-4">
+            <Shield className="text-[#CCFF00]" size={32} />
+          </div>
+          <h4 className={`${blackOps.className} text-xl mb-2 uppercase`}>
+            Tu privacidad es nuestra prioridad
+          </h4>
+          <p className="text-gray-400 text-sm">
+            Cumplimos con las políticas de Google Play sobre la eliminación de
+            datos. Cualquier usuario puede solicitar el borrado de su
+            información personal desde la App o enviando un correo a
+            <span className="text-[#CCFF00]"> manage.adfits@outlook.com</span>.
+            Los datos se eliminan tras un periodo de resguardo de 30 días.
+          </p>
         </div>
       </section>
 
@@ -278,7 +325,9 @@ export default function LandingPage() {
         <div className="max-w-6xl mx-auto px-6">
           <div className="grid md:grid-cols-4 gap-12 mb-16">
             <div className="col-span-2">
-              <h1 className={`${blackOps.className} text-3xl tracking-tighter text-[#CCFF00] mb-4`}>
+              <h1
+                className={`${blackOps.className} text-3xl tracking-tighter text-[#CCFF00] mb-4`}
+              >
                 AD FITS
               </h1>
               <p className="text-gray-500 max-w-sm mb-6">
@@ -293,20 +342,79 @@ export default function LandingPage() {
             </div>
 
             <div>
-              <h4 className="font-bold mb-6 text-white uppercase italic">Plataforma</h4>
+              <h4 className="font-bold mb-6 text-white uppercase italic">
+                Plataforma
+              </h4>
               <ul className="space-y-4 text-sm text-gray-500">
-                <li><a href="#features" className="hover:text-[#CCFF00] transition">Funciones</a></li>
-                <li><a href="#pricing" className="hover:text-[#CCFF00] transition">Precios</a></li>
-                <li><button className="hover:text-[#CCFF00] transition">Descargar APK</button></li>
+                <li>
+                  <a
+                    href="#features"
+                    className="hover:text-[#CCFF00] transition"
+                  >
+                    Funciones
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#pricing"
+                    className="hover:text-[#CCFF00] transition"
+                  >
+                    Precios
+                  </a>
+                </li>
+                <li>
+                  <button className="hover:text-[#CCFF00] transition">
+                    Descargar APK
+                  </button>
+                </li>
               </ul>
             </div>
 
             <div>
-              <h4 className="font-bold mb-6 text-white uppercase italic">Legal</h4>
+              <h4 className="font-bold mb-6 text-white uppercase italic">
+                Legal
+              </h4>
               <ul className="space-y-4 text-sm text-gray-500">
-                <li><a href="/privacy" className="hover:text-[#CCFF00] transition flex items-center gap-2"><Shield size={14} /> Privacidad</a></li>
-                <li><a href="/terms" className="hover:text-[#CCFF00] transition flex items-center gap-2"><CheckCircle size={14} /> Términos</a></li>
-                <li><a href="mailto:soporte@adfits.com" className="hover:text-[#CCFF00] transition">Soporte</a></li>
+                <li>
+                  <a
+                    href="#faq"
+                    className="hover:text-[#CCFF00] transition flex items-center gap-2"
+                  >
+                    <Shield size={14} /> Política de Datos
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#faq"
+                    className="hover:text-[#CCFF00] transition flex items-center gap-2"
+                  >
+                    <CheckCircle size={14} /> Eliminación de Cuenta
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/privacy"
+                    className="hover:text-[#CCFF00] transition flex items-center gap-2"
+                  >
+                    <Shield size={14} /> Privacidad
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/terms"
+                    className="hover:text-[#CCFF00] transition flex items-center gap-2"
+                  >
+                    <CheckCircle size={14} /> Términos
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="mailto:manage.adfits@outlook.com"
+                    className="hover:text-[#CCFF00] transition"
+                  >
+                    Soporte
+                  </a>
+                </li>
               </ul>
             </div>
           </div>
@@ -330,19 +438,41 @@ export default function LandingPage() {
 }
 
 // Componentes Pequeños
-function FeatureCard({ icon, title, desc }: { icon: any; title: string; desc: string; }) {
+function FeatureCard({
+  icon,
+  title,
+  desc,
+}: {
+  icon: any;
+  title: string;
+  desc: string;
+}) {
   return (
     <div className="p-8 rounded-3xl bg-white/5 border border-white/5 hover:border-[#CCFF00]/30 transition group">
       <div className="mb-4 p-3 bg-[#121212] w-fit rounded-2xl group-hover:scale-110 transition">
         {icon}
       </div>
-      <h4 className={`${blackOps.className} text-xl mb-2 uppercase italic tracking-tighter`}>{title}</h4>
+      <h4
+        className={`${blackOps.className} text-xl mb-2 uppercase italic tracking-tighter`}
+      >
+        {title}
+      </h4>
       <p className="text-gray-400 text-sm leading-relaxed">{desc}</p>
     </div>
   );
 }
 
-function StepCard({ number, icon, title, desc }: { number: string; icon: any; title: string; desc: string; }) {
+function StepCard({
+  number,
+  icon,
+  title,
+  desc,
+}: {
+  number: string;
+  icon: any;
+  title: string;
+  desc: string;
+}) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -350,13 +480,17 @@ function StepCard({ number, icon, title, desc }: { number: string; icon: any; ti
       viewport={{ once: true }}
       className="relative z-10 flex flex-col items-center text-center p-8 rounded-3xl bg-[#121212] border border-white/5 hover:border-[#CCFF00]/20 transition group"
     >
-      <div className={`${blackOps.className} text-6xl text-white/5 absolute -top-6 left-1/2 -translate-x-1/2 group-hover:text-[#CCFF00]/10 transition pointer-events-none`}>
+      <div
+        className={`${blackOps.className} text-6xl text-white/5 absolute -top-6 left-1/2 -translate-x-1/2 group-hover:text-[#CCFF00]/10 transition pointer-events-none`}
+      >
         {number}
       </div>
       <div className="mb-6 p-5 bg-white/5 rounded-2xl shadow-xl border border-white/5 group-hover:scale-110 transition">
         {icon}
       </div>
-      <h4 className={`${blackOps.className} text-xl mb-3 text-[#CCFF00] uppercase italic tracking-tighter`}>
+      <h4
+        className={`${blackOps.className} text-xl mb-3 text-[#CCFF00] uppercase italic tracking-tighter`}
+      >
         {title}
       </h4>
       <p className="text-gray-500 text-sm leading-relaxed">{desc}</p>
