@@ -23,9 +23,13 @@ export default function PrivacyPolicy() {
           2. PROCESAMIENTO DE PAGOS
         </h2>
         <p>
-          Los pagos se procesan a través de proveedores externos (PayPal y
-          PayPhone). AD Fits no almacena información de tarjetas de crédito o
-          débito en sus servidores.
+          La suscripción del dueño del Box se procesa exclusivamente a través
+          de Google Play (Android) o el App Store (iOS), como una compra
+          dentro de la aplicación gestionada por dichas plataformas. AD Fits
+          no almacena información de tarjetas de crédito o débito en sus
+          servidores. Los pagos que los atletas realizan a su Box (efectivo o
+          transferencia) se registran manualmente por el coach y no pasan por
+          ninguna pasarela de pago.
         </p>
 
         <h2 className="text-xl font-bold text-white mt-8 mb-4">
@@ -42,8 +46,9 @@ export default function PrivacyPolicy() {
         </h2>
         <p>
           Los usuarios pueden solicitar la eliminación de sus datos en cualquier
-          momento enviando un correo a soporte@adfits.com o desde la
-          configuración de la app.
+          momento desde la configuración de la app. La cuenta entra en un
+          periodo de gracia de 30 días antes del borrado definitivo. También
+          puedes escribirnos a soporte@adfits.com.
         </p>
 
         <h2 className="text-xl font-bold text-white mt-8 mb-4">

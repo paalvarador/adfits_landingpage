@@ -8,6 +8,9 @@ import {
   Smartphone,
   ArrowRight,
   Activity,
+  Timer,
+  BookOpen,
+  QrCode,
 } from "lucide-react";
 import React from "react";
 
@@ -50,7 +53,7 @@ export default function LandingPage() {
             animate={{ opacity: 1, y: 0 }}
             className="inline-block px-4 py-1 border border-[#CCFF00]/30 rounded-full text-[#CCFF00] text-xs font-bold mb-6 bg-[#CCFF00]/10"
           >
-            NUEVA VERSIÓN 1.0 DISPONIBLE
+            DISPONIBLE PARA ANDROID E IOS
           </motion.div>
 
           <motion.h2
@@ -73,7 +76,7 @@ export default function LandingPage() {
             <button
               className={`${blackOps.className} bg-[#CCFF00] text-black px-10 py-4 rounded-xl text-lg flex items-center justify-center gap-2 hover:shadow-[0_0_20px_rgba(204,255,0,0.4)] transition uppercase`}
             >
-              PROBAR 30 DÍAS GRATIS <ArrowRight size={20} />
+              PROBAR 28 DÍAS GRATIS <ArrowRight size={20} />
             </button>
           </div>
         </div>
@@ -88,18 +91,33 @@ export default function LandingPage() {
           <div className="grid md:grid-cols-3 gap-8">
             <FeatureCard
               icon={<Zap className="text-[#CCFF00]" />}
-              title="WODs al instante"
-              desc="Programa los entrenamientos y deja que tus atletas los vean antes de llegar al Box."
+              title="WODs y Horario Recurrente"
+              desc="Programa los entrenamientos y arma tu horario semanal una sola vez: las clases se generan solas cada noche."
             />
             <FeatureCard
               icon={<Shield className="text-[#CCFF00]" />}
-              title="Control de Pagos"
-              desc="Registra pagos en efectivo o transferencia y activa a tus atletas con un solo clic. Mantén tu flujo de caja en orden."
+              title="Pagos y Deudas al Día"
+              desc="Registra pagos en efectivo o transferencia, controla pagos parciales y envía recordatorios de deuda por WhatsApp con un clic."
             />
             <FeatureCard
               icon={<Activity className="text-[#CCFF00]" />}
               title="Métricas Pro"
-              desc="Visualiza el crecimiento de tu Box y el rendimiento de tus atletas en tiempo real."
+              desc="Visualiza ingresos, atletas activos y asistencia de tu Box en tiempo real, exportables en PDF."
+            />
+            <FeatureCard
+              icon={<Timer className="text-[#CCFF00]" />}
+              title="Cronómetro Integrado"
+              desc="AMRAP, EMOM, For Time y Tabata listos para proyectar en clase, sin apps externas."
+            />
+            <FeatureCard
+              icon={<BookOpen className="text-[#CCFF00]" />}
+              title="Diccionario de Ejercicios"
+              desc="Más de 25 movimientos de CrossFit explicados con video, a disposición de coaches y atletas."
+            />
+            <FeatureCard
+              icon={<QrCode className="text-[#CCFF00]" />}
+              title="Check-in por QR"
+              desc="Tus atletas registran su asistencia escaneando un QR y suben en el ranking mensual del Box."
             />
           </div>
         </div>
@@ -129,7 +147,7 @@ export default function LandingPage() {
               number="01"
               icon={<Smartphone size={32} className="text-[#CCFF00]" />}
               title="Descarga la App"
-              desc="Crea tu cuenta de administrador en segundos. Disponible para Android."
+              desc="Crea tu cuenta de administrador en segundos. Disponible para Android e iOS."
             />
 
             <StepCard
@@ -161,7 +179,8 @@ export default function LandingPage() {
           </motion.h3>
           <p className="text-gray-400 max-w-xl mx-auto">
             Gestiona tu comunidad con la potencia que necesitas. Configura tu
-            suscripción directamente desde la App tras tu mes de prueba.
+            suscripción directamente desde la App (Google Play o App Store)
+            tras tu periodo de prueba.
           </p>
         </div>
 
@@ -182,11 +201,11 @@ export default function LandingPage() {
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle size={16} className="text-[#CCFF00]" />{" "}
-                Programación de WODs
+                WODs y Horario Recurrente
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Pagos
-                PayPhone / PayPal
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Check-in
+                por QR
               </li>
             </ul>
           </div>
@@ -215,12 +234,12 @@ export default function LandingPage() {
                 Estadísticas de Ingresos
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Gestión de
-                Múltiples Coaches
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Staff de
+                Coaches Adicional
               </li>
               <li className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-[#CCFF00]" /> Banner de
-                Anuncios Pro
+                <CheckCircle size={16} className="text-[#CCFF00]" /> Novedades
+                y Anuncios del Box
               </li>
             </ul>
           </div>
@@ -245,7 +264,7 @@ export default function LandingPage() {
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle size={16} className="text-[#CCFF00]" /> Exportación
-                de Datos Contables
+                de Reportes en PDF
               </li>
             </ul>
           </div>
@@ -255,7 +274,7 @@ export default function LandingPage() {
           <button
             className={`${blackOps.className} bg-[#CCFF00] text-black px-12 py-5 rounded-2xl text-xl hover:shadow-[0_0_30px_rgba(204,255,0,0.5)] transition active:scale-95 uppercase`}
           >
-            EMPIEZA TU PRUEBA DE 30 DÍAS GRATIS
+            EMPIEZA TU PRUEBA DE 28 DÍAS GRATIS
           </button>
         </div>
       </section>
@@ -274,24 +293,28 @@ export default function LandingPage() {
 
           <div className="space-y-4">
             <FaqItem
-              question="¿Realmente es gratis los primeros 30 días?"
-              answer="Sí, totalmente. Tienes acceso a todas las funciones del plan IDEAL durante un mes. No pedimos tarjeta de crédito para iniciar."
+              question="¿Realmente es gratis los primeros 28 días?"
+              answer="Sí, totalmente. Tienes acceso a todas las funciones del plan IDEAL durante 28 días. No pedimos tarjeta de crédito para iniciar."
             />
             <FaqItem
               question="¿Cómo pago mi suscripción de AD Fits?"
-              answer="Si estás en Ecuador, puedes suscribirte usando PayPhone o PayPal. Para el resto del mundo el pago se realiza de forma segura a través de PayPal."
+              answer="Tu suscripción como dueño del Box se gestiona de forma segura a través de Google Play (Android) o el App Store (iOS). Se renueva automáticamente según el plan mensual o anual que elijas, y puedes cancelarla cuando quieras desde los ajustes de tu cuenta en la tienda."
             />
             <FaqItem
-              question="¿Mis atletas también pagan por estas pasarelas?"
-              answer="En esta versión MVP, el cobro a tus atletas se maneja de forma tradicional (efectivo o transferencia). Tú simplemente los activas en el sistema. Las pasarelas integradas son exclusivamente para tu suscripción como dueño del Box."
+              question="¿Mis atletas también pagan por Google Play o App Store?"
+              answer="No. El cobro a tus atletas se maneja de forma tradicional (efectivo o transferencia), y tú los activas en el sistema con un clic. La suscripción a través de la tienda es exclusivamente para tu pago como dueño del Box."
             />
             <FaqItem
-              question="¿Qué pasa si decido no continuar después del mes gratis?"
+              question="¿Qué pasa si decido no continuar después de la prueba gratis?"
               answer="Tu cuenta pasará a estado inactivo. No habrá cobros automáticos ni penalizaciones. Tus datos se guardarán por si decides volver más tarde."
             />
             <FaqItem
               question="¿Mis atletas tienen que pagar por la App?"
-              answer="No, la descarga para atletas es gratuita. El servicio lo cubre el dueño del Box mediante su suscripción mensual."
+              answer="No, la descarga para atletas es gratuita. El servicio lo cubre el dueño del Box mediante su suscripción."
+            />
+            <FaqItem
+              question="¿AD Fits funciona en iPhone?"
+              answer="Sí. AD Fits está disponible tanto para Android (Google Play) como para iOS (App Store)."
             />
             <FaqItem
               question="¿Cómo puedo eliminar mi cuenta y mis datos personales?"
@@ -311,10 +334,10 @@ export default function LandingPage() {
             Tu privacidad es nuestra prioridad
           </h4>
           <p className="text-gray-400 text-sm">
-            Cumplimos con las políticas de Google Play sobre la eliminación de
-            datos. Cualquier usuario puede solicitar el borrado de su
-            información personal desde la App o enviando un correo a
-            <span className="text-[#CCFF00]"> manage.adfits@outlook.com</span>.
+            Cumplimos con las políticas de Google Play y App Store sobre la
+            eliminación de datos. Cualquier usuario puede solicitar el borrado
+            de su información personal desde la App o enviando un correo a
+            <span className="text-[#CCFF00]"> soporte@adfits.com</span>.
             Los datos se eliminan tras un periodo de resguardo de 30 días.
           </p>
         </div>
@@ -363,9 +386,24 @@ export default function LandingPage() {
                   </a>
                 </li>
                 <li>
-                  <button className="hover:text-[#CCFF00] transition">
-                    Descargar APK
-                  </button>
+                  <a
+                    href="https://play.google.com/store/apps/details?id=com.ardev.adfits"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#CCFF00] transition"
+                  >
+                    Descargar en Google Play
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://apps.apple.com/app/id6761405755"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#CCFF00] transition"
+                  >
+                    Descargar en App Store
+                  </a>
                 </li>
               </ul>
             </div>
@@ -409,7 +447,7 @@ export default function LandingPage() {
                 </li>
                 <li>
                   <a
-                    href="mailto:manage.adfits@outlook.com"
+                    href="mailto:soporte@adfits.com"
                     className="hover:text-[#CCFF00] transition"
                   >
                     Soporte
@@ -423,12 +461,29 @@ export default function LandingPage() {
             <p className="text-gray-600 text-xs">
               &copy; 2026 AD FITS. Hecho para atletas por atletas.
             </p>
-            <div className="flex gap-6">
-              <img
-                src="https://img.shields.io/badge/Google_Play-Black?logo=googleplay&logoColor=white&style=for-the-badge"
-                alt="Google Play"
-                className="h-10 hover:scale-105 transition cursor-pointer"
-              />
+            <div className="flex gap-4">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.ardev.adfits"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="https://img.shields.io/badge/Google_Play-Black?logo=googleplay&logoColor=white&style=for-the-badge"
+                  alt="Google Play"
+                  className="h-10 hover:scale-105 transition cursor-pointer"
+                />
+              </a>
+              <a
+                href="https://apps.apple.com/app/id6761405755"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="https://img.shields.io/badge/App_Store-Black?logo=apple&logoColor=white&style=for-the-badge"
+                  alt="App Store"
+                  className="h-10 hover:scale-105 transition cursor-pointer"
+                />
+              </a>
             </div>
           </div>
         </div>
